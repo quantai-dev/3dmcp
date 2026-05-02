@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+*.glb
+*.gltf
+*.obj
+.vscode/
+.idea/
+coverage/
+.nyc_output/
+
+# Development/internal files
+.claude/
+PROJECT_SUMMARY.md
+3d_mcp_demo_report.md
+VIEWING.md
+RELEASE_CHECKLIST.md
+README_PUBLIC.md

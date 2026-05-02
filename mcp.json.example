@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/spec/main/schema/mcp-schema.json",
+  "mcpServers": {
+    "3d-scene": {
+      "name": "3D Scene Creator",
+      "description": "Create and animate 3D scenes with primitives, models, and skeletal animations",
+      "command": "node",
+      "args": ["/path/to/3dmcp/dist/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
